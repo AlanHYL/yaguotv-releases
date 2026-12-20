@@ -1,10 +1,11 @@
 {
-  "version": "1.0.0",
-  "release_notes": "YaGuoTV 1.0.0：芽果中转站账号登录、自有图片/视频模型、自有技能广场。",
+  "version": "1.0.1",
+  "release_notes": "YaGuoTV 1.0.1：深度模型改为自有仓库分发，程序内不再含任何上游链接。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.0.0/YaGuoTV-1.0.0-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.0.0/YaGuoTV-1.0.0-windows-setup.exe"
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.0.1/YaGuoTV-1.0.1-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.0.1/YaGuoTV-1.0.1-windows-setup.exe",
+      "file_size": 92371341
     }
   }
 }
