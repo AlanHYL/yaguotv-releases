@@ -1,11 +1,11 @@
 {
-  "version": "1.4.4",
-  "release_notes": "YaGuoTV 1.4.4：团队共创局域网转发实测通过（模型调用经发起者电脑转发并消耗发起者额度）；修复共享项目下载失败与重启后共享自动恢复（成员与踢出记录保留）。",
+  "version": "1.4.5",
+  "release_notes": "YaGuoTV 1.4.5：团队共创局域网转发实测通过（模型调用经发起者电脑转发并消耗发起者额度）；修复共享项目打包下载、重启后共享自动恢复（成员与踢出记录保留）及更新检查清单源。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.4.4/YaGuoTV-1.4.4-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.4.4/YaGuoTV-1.4.4-windows-setup.exe",
-      "file_size": 101341188
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.4.5/YaGuoTV-1.4.5-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.4.5/YaGuoTV-1.4.5-windows-setup.exe",
+      "file_size": 101344809
     }
   }
 }
