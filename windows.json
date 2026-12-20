@@ -1,11 +1,11 @@
 {
-  "version": "1.4.0",
-  "release_notes": "YaGuoTV 1.4.0：中转站用量只统计本应用专用令牌；团队共创支持成员栏/踢出成员，成员模型调用消耗发起者额度；上游更新检测器区分显示 YaGuoTV 自身版本与上游基准。",
+  "version": "1.4.4",
+  "release_notes": "YaGuoTV 1.4.4：团队共创局域网转发实测通过（模型调用经发起者电脑转发并消耗发起者额度）；修复共享项目下载失败与重启后共享自动恢复（成员与踢出记录保留）。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.4.0/YaGuoTV-1.4.0-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.4.0/YaGuoTV-1.4.0-windows-setup.exe",
-      "file_size": 101340328
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.4.4/YaGuoTV-1.4.4-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.4.4/YaGuoTV-1.4.4-windows-setup.exe",
+      "file_size": 101341188
     }
   }
 }
