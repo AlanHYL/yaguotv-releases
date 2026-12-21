@@ -1,11 +1,11 @@
 {
-  "version": "1.5.2",
-  "release_notes": "YaGuoTV 1.5.2：图片/视频生成关闭水印；参考素材取件改用独立域名 img.apiyaguo.top；对象存储部署在智星云实例，中转站仅转发不占空间。",
+  "version": "1.5.3",
+  "release_notes": "YaGuoTV 1.5.3：对象存储直连智星云实例公网地址，去掉中转站转发与额外域名；图片/视频生成关闭水印。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.5.2/YaGuoTV-1.5.2-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.5.2/YaGuoTV-1.5.2-windows-setup.exe",
-      "file_size": 101349928
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.5.3/YaGuoTV-1.5.3-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.5.3/YaGuoTV-1.5.3-windows-setup.exe",
+      "file_size": 101346225
     }
   }
 }
