@@ -1,11 +1,11 @@
 {
-  "version": "1.6.1",
-  "release_notes": "YaGuoTV 1.6.1：修复新装或旧版设置中仍显示旧品牌名的问题（AI 助手默认名称改为 YaGuoTV，WebDAV 默认目录、备份文件名、内置插件标题、Logo 标题等一并清理；旧安装中未修改过的旧默认值会自动迁移，用户自己改过的名称保持不变）。",
+  "version": "1.6.2",
+  "release_notes": "YaGuoTV 1.6.2：首次启动引导页全新改版——YaGuoTV 原创插画、深绿品牌分栏与全新个人档案表单；旧版插画已移除，头像与称呼设置流程保持不变。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.6.1/YaGuoTV-1.6.1-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.6.1/YaGuoTV-1.6.1-windows-setup.exe",
-      "file_size": 101404040
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.6.2/YaGuoTV-1.6.2-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.6.2/YaGuoTV-1.6.2-windows-setup.exe",
+      "file_size": 101464802
     }
   }
 }
