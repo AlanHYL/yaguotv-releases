@@ -1,11 +1,11 @@
 {
-  "version": "1.5.1",
-  "release_notes": "YaGuoTV 1.5.1：雅果对象存储部署在智星云实例（公网端口 223.109.239.36:12769），中转站只转发不存文件；上传登记中转站注册账号 + App 档案称呼，后台按此显示并可设保存时长（10分钟~24小时）。",
+  "version": "1.5.2",
+  "release_notes": "YaGuoTV 1.5.2：图片/视频生成关闭水印；参考素材取件改用独立域名 img.apiyaguo.top；对象存储部署在智星云实例，中转站仅转发不占空间。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.5.1/YaGuoTV-1.5.1-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.5.1/YaGuoTV-1.5.1-windows-setup.exe",
-      "file_size": 101345376
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.5.2/YaGuoTV-1.5.2-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.5.2/YaGuoTV-1.5.2-windows-setup.exe",
+      "file_size": 101349928
     }
   }
 }
