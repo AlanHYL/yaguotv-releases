@@ -5,7 +5,7 @@
     "windows": {
       "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.6.2/YaGuoTV-1.6.2-windows-setup.exe",
       "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.6.2/YaGuoTV-1.6.2-windows-setup.exe",
-      "file_size": 101464802
+      "file_size": 101464834
     }
   }
 }
