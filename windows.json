@@ -1,11 +1,11 @@
 {
-  "version": "1.5.3",
-  "release_notes": "YaGuoTV 1.5.3：对象存储直连智星云实例公网地址，去掉中转站转发与额外域名；图片/视频生成关闭水印。",
+  "version": "1.5.4",
+  "release_notes": "YaGuoTV 1.5.4：雅果默认存储迁到 compshare 实例（现成 HTTPS，https://8893-cpod-1vwlwiluriaa-s1.pod.compshare.cn）；中转站零改动；图片/视频生成关闭水印。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.5.3/YaGuoTV-1.5.3-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.5.3/YaGuoTV-1.5.3-windows-setup.exe",
-      "file_size": 101346225
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.5.4/YaGuoTV-1.5.4-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.5.4/YaGuoTV-1.5.4-windows-setup.exe",
+      "file_size": 101350497
     }
   }
 }
