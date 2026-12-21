@@ -1,11 +1,11 @@
 {
-  "version": "1.6.0",
-  "release_notes": "YaGuoTV 1.6.0：已对标合并上游 Reveric v0.14.0（编辑工作台/历史/画布范围/更新检查等更新），保留 YaGuoTV 全部品牌与功能改造；修复 /utf-8 编译编码问题。",
+  "version": "1.6.1",
+  "release_notes": "YaGuoTV 1.6.1：修复新装或旧版设置中仍显示旧品牌名的问题（AI 助手默认名称改为 YaGuoTV，WebDAV 默认目录、备份文件名、内置插件标题、Logo 标题等一并清理；旧安装中未修改过的旧默认值会自动迁移，用户自己改过的名称保持不变）。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.6.0/YaGuoTV-1.6.0-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.6.0/YaGuoTV-1.6.0-windows-setup.exe",
-      "file_size": 101407536
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.6.1/YaGuoTV-1.6.1-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.6.1/YaGuoTV-1.6.1-windows-setup.exe",
+      "file_size": 101404040
     }
   }
 }
