@@ -1,11 +1,11 @@
 {
-  "version": "1.5.0",
-  "release_notes": "YaGuoTV 1.5.0：新增「雅果默认存储」对象存储（无需密钥，选中即用），视频/图片生成参考素材自动上传临时直链并到期清理；后台本地 WebGUI 可管理保存时长（10分钟~24小时）与查看各用户存储内容。",
+  "version": "1.5.1",
+  "release_notes": "YaGuoTV 1.5.1：雅果对象存储部署在智星云实例（公网端口 223.109.239.36:12769），中转站只转发不存文件；上传登记中转站注册账号 + App 档案称呼，后台按此显示并可设保存时长（10分钟~24小时）。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.5.0/YaGuoTV-1.5.0-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.5.0/YaGuoTV-1.5.0-windows-setup.exe",
-      "file_size": 101345212
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.5.1/YaGuoTV-1.5.1-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.5.1/YaGuoTV-1.5.1-windows-setup.exe",
+      "file_size": 101345376
     }
   }
 }
