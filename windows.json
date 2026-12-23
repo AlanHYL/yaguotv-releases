@@ -1,11 +1,11 @@
 {
-  "version": "1.6.3",
-  "release_notes": "YaGuoTV 1.6.3：模型配置新增 Magpie 本地 AI 路由渠道（默认网关 http://127.0.0.1:3425/v1、本机密钥 magpie，支持一键获取模型并启用，卡片右上角可直接下载 Magpie）；首次启动引导页插画更换为全新无水印墨绿胶片光影图。",
+  "version": "1.6.4",
+  "release_notes": "YaGuoTV 1.6.4：全站界面升级为「灵感抽屉」暖纸贴纸风格，原有页面与功能全部保留。顶部导航支持收纳、悬停自动展开和固定；首页标题加入 Logo 并升级为「和 YaGuoTV 一起创作，把创意留在桌面」；设置-关于、回收站、MCP 编辑、插件页、资产库空态等页面增加可读底板；重做小说与剧本编辑器左侧导航栏和图标，画布、导演台、剪辑台、封面工坊、地图工坊、模型配置等页面统一换肤。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.6.3/YaGuoTV-1.6.3-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.6.3/YaGuoTV-1.6.3-windows-setup.exe",
-      "file_size": 101417267
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.6.4/YaGuoTV-1.6.4-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.6.4/YaGuoTV-1.6.4-windows-setup.exe",
+      "file_size": 101446755
     }
   }
 }
