@@ -1,11 +1,11 @@
 {
-  "version": "1.7.0",
-  "release_notes": "YaGuoTV 1.7.0：底层创作能力升级，保留「灵感抽屉」界面与芽果中转站账号体系。新增视频编辑与视频延长入口、画布/分镜/素材与生成任务按作品隔离、竖屏与更多画面比例（最高 4K）、AI 对话图表与只读作品卡片展示、电脑端窗口卡顿诊断，以及生成任务排队和暂存素材保护等稳定性修复。",
+  "version": "1.7.1",
+  "release_notes": "YaGuoTV 1.7.1：修复画布视频节点附属功能的模型选择——「编辑」「延长视频」现在可选择芽果中转站 SD2.5 / SD2.5-Flash，「转录」已接入芽果中转站 whisper-1 转写通道；延长视频已实测成功出片。编辑与转录功能需中转站后台开启对应能力/语音转写通道后使用。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.0/YaGuoTV-1.7.0-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.0/YaGuoTV-1.7.0-windows-setup.exe",
-      "file_size": 101875888
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.1/YaGuoTV-1.7.1-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.1/YaGuoTV-1.7.1-windows-setup.exe",
+      "file_size": 101868343
     }
   }
 }
