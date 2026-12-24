@@ -1,11 +1,11 @@
 {
-  "version": "1.7.2",
-  "release_notes": "YaGuoTV 1.7.2：按芽果中转站实际模型调整——移除画布视频节点中暂时没有模型支持的「转录」入口与芽果 whisper-1 占位映射；保留「编辑」「延长视频」对芽果 SD2.5 / SD2.5-Flash 的模型选择。",
+  "version": "1.7.3",
+  "release_notes": "YaGuoTV 1.7.3：画布「编辑」任务改为按原视频长度向上取整的整数秒数提交给芽果中转站用于计费，配合中转站的编辑兼容更新；生成与延长视频的提交方式保持不变。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.2/YaGuoTV-1.7.2-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.2/YaGuoTV-1.7.2-windows-setup.exe",
-      "file_size": 101867635
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.3/YaGuoTV-1.7.3-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.3/YaGuoTV-1.7.3-windows-setup.exe",
+      "file_size": 101858882
     }
   }
 }
