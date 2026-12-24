@@ -1,11 +1,11 @@
 {
-  "version": "1.7.3",
-  "release_notes": "YaGuoTV 1.7.3：画布「编辑」任务改为按原视频长度向上取整的整数秒数提交给芽果中转站用于计费，配合中转站的编辑兼容更新；生成与延长视频的提交方式保持不变。",
+  "version": "1.7.4",
+  "release_notes": "YaGuoTV 1.7.4：分发版移除内置示例内容。新用户首次安装后不再自动生成示例小说和示例剧本，作品库里也不再显示 Demo 创建入口，安装即是干净空库。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.3/YaGuoTV-1.7.3-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.3/YaGuoTV-1.7.3-windows-setup.exe",
-      "file_size": 101858882
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.4/YaGuoTV-1.7.4-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.4/YaGuoTV-1.7.4-windows-setup.exe",
+      "file_size": 101465633
     }
   }
 }
