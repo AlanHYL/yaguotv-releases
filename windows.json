@@ -1,11 +1,11 @@
 {
-  "version": "1.7.4",
-  "release_notes": "YaGuoTV 1.7.4：分发版移除内置示例内容。新用户首次安装后不再自动生成示例小说和示例剧本，作品库里也不再显示 Demo 创建入口，安装即是干净空库。",
+  "version": "1.7.5",
+  "release_notes": "YaGuoTV 1.7.5：模型清单改为跟芽果中转站实时同步。中转站新增对话、生图、视频、语音合成模型后，点刷新、重新登录或重启应用即可自动同步到对应功能；画布的视频生成和视频编辑不再固定只有 SD2.5 / SD2.5-Flash，新视频模型会按型号版本自动匹配分辨率、时长和可用模式（例如 SD2.6 为 720p / 1080p / 4k、4–30 秒、支持参考/编辑/延长）。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.4/YaGuoTV-1.7.4-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.4/YaGuoTV-1.7.4-windows-setup.exe",
-      "file_size": 101465633
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.5/YaGuoTV-1.7.5-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.5/YaGuoTV-1.7.5-windows-setup.exe",
+      "file_size": 101467915
     }
   }
 }
