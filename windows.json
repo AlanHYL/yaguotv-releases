@@ -1,11 +1,11 @@
 {
-  "version": "1.7.5",
-  "release_notes": "YaGuoTV 1.7.5：模型清单改为跟芽果中转站实时同步。中转站新增对话、生图、视频、语音合成模型后，点刷新、重新登录或重启应用即可自动同步到对应功能；画布的视频生成和视频编辑不再固定只有 SD2.5 / SD2.5-Flash，新视频模型会按型号版本自动匹配分辨率、时长和可用模式（例如 SD2.6 为 720p / 1080p / 4k、4–30 秒、支持参考/编辑/延长）。",
+  "version": "1.7.6",
+  "release_notes": "YaGuoTV 1.7.6：画布图片、视频、音频卡片里的 @ 引用标签优化显示：不再显示内部编码，改为小缩略图加可读名称（如「@参考图 1」或节点名称）；鼠标移到标签上会弹出较大图片/首帧预览并显示用途和序号，点击仍打开原完整预览。底层提示词格式、保存和提交逻辑保持不变。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.5/YaGuoTV-1.7.5-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.5/YaGuoTV-1.7.5-windows-setup.exe",
-      "file_size": 101467915
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.6/YaGuoTV-1.7.6-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.6/YaGuoTV-1.7.6-windows-setup.exe",
+      "file_size": 101466261
     }
   }
 }
