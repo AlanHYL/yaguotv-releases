@@ -1,11 +1,11 @@
 {
-  "version": "1.7.6",
-  "release_notes": "YaGuoTV 1.7.6：画布图片、视频、音频卡片里的 @ 引用标签优化显示：不再显示内部编码，改为小缩略图加可读名称（如「@参考图 1」或节点名称）；鼠标移到标签上会弹出较大图片/首帧预览并显示用途和序号，点击仍打开原完整预览。底层提示词格式、保存和提交逻辑保持不变。",
+  "version": "1.7.7",
+  "release_notes": "YaGuoTV 1.7.7：画布图片、视频、音频卡片里输入 @ 弹出的参考素材选择框也已优化：每一项显示小缩略图、可读名称（如「@参考图 1」或素材名称）和用途/序号，鼠标移上去会在旁边弹出较大的图片/视频首帧预览；点击后的插入逻辑、提示词保存格式和提交内容保持不变。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.6/YaGuoTV-1.7.6-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.6/YaGuoTV-1.7.6-windows-setup.exe",
-      "file_size": 101466261
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.7/YaGuoTV-1.7.7-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.7.7/YaGuoTV-1.7.7-windows-setup.exe",
+      "file_size": 101480619
     }
   }
 }
