@@ -1,11 +1,11 @@
 {
-  "version": "1.8.0",
-  "release_notes": "YaGuoTV 1.8.0：新增「短剧带货」模块（顶部导航「创作」分组内）。\n\n支持上传人物图和产品图，选择「外星人带货 / 外星人科普」，设置 5–120 秒总时长与自动/手动分段，一键生成全片策划（要点、场景、人物声线、分段台词）。可逐段审核、修改后生成分镜提示词（引用图号与逐字保留对白），调用芽果中转站视频模型逐段出片，全部选片后自动合成成片并在应用内预览。支持任务新建、重命名、复制、删除与本地保存；可随时修改每段提示词、重新生成或上传本地视频。",
+  "version": "1.8.1",
+  "release_notes": "YaGuoTV 1.8.1：短剧带货补齐缺失功能。\n\n- 专属背景音乐：成片自动混入主题曲（淡入淡出，25% 音量），可开关。\n- 联网搜索：策划前调用 DeepSeek 联网搜索补充资料，策划审核页展示参考来源。\n- AI 二次配音：全片台词按角色音色重新合成普通话配音并替换原声（8 种中文音色，可逐角色调整），可与背景音乐混合；成片后可一键重新配音。\n- 编号拼图参考：可选把本段人物与产品参考图拼成一张带「图N」编号的参考图，支持预览，适配只接收少量参考图的视频模型；默认保持多图直传。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.0/YaGuoTV-1.8.0-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.0/YaGuoTV-1.8.0-windows-setup.exe",
-      "file_size": 101584103
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.1/YaGuoTV-1.8.1-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.1/YaGuoTV-1.8.1-windows-setup.exe",
+      "file_size": 104223571
     }
   }
 }
