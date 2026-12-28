@@ -1,11 +1,11 @@
 {
-  "version": "1.8.1",
-  "release_notes": "YaGuoTV 1.8.1：短剧带货补齐缺失功能。\n\n- 专属背景音乐：成片自动混入主题曲（淡入淡出，25% 音量），可开关。\n- 联网搜索：策划前调用 DeepSeek 联网搜索补充资料，策划审核页展示参考来源。\n- AI 二次配音：全片台词按角色音色重新合成普通话配音并替换原声（8 种中文音色，可逐角色调整），可与背景音乐混合；成片后可一键重新配音。\n- 编号拼图参考：可选把本段人物与产品参考图拼成一张带「图N」编号的参考图，支持预览，适配只接收少量参考图的视频模型；默认保持多图直传。",
+  "version": "1.8.2",
+  "release_notes": "YaGuoTV 1.8.2：短剧带货策划模型与模型配置同步，并支持推理强度。\n\n- 策划模型默认跟随「模型配置」里选好的默认对话模型和推理强度；升级后旧任务自动改为跟随默认，新建任务同样默认跟随；手动在短剧里切换后只影响当前任务。\n- 策划模型选择框改为与模型配置相同的样式：支持搜索、服务商筛选、模型列表，右侧直接选择推理强度（关闭/最低/低/中/高/极高/最高或该模型支持的档位），当前档位显示在模型后面。\n- 策划和分镜请求按所选推理强度发送对应参数，并按不同模型与渠道规则处理思考开关。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.1/YaGuoTV-1.8.1-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.1/YaGuoTV-1.8.1-windows-setup.exe",
-      "file_size": 104223571
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.2/YaGuoTV-1.8.2-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.2/YaGuoTV-1.8.2-windows-setup.exe",
+      "file_size": 104213752
     }
   }
 }
