@@ -1,11 +1,11 @@
 {
-  "version": "1.8.4",
-  "release_notes": "YaGuoTV 1.8.4：画布图片预设新增「角色四视图」。\n\n- 入口在画布图片生成卡片的「预设 → 设定图」里（角色三视图下面），图片节点工具栏的九宫格预设菜单里也同步加入。\n- 选中后自动在提示词前拼接角色四视图指令：纯白背景、高清 4k、左边头部正面特写、右边全身正面/侧面/背面三视图完整并列、全身正面和侧面脸部用竖向椭圆形不透明白色块遮挡，保证发型配饰服装一致、左侧人物正视镜头；用户自己写的提示词原样保留在后面，移除预设即恢复原样。",
+  "version": "1.8.5",
+  "release_notes": "YaGuoTV 1.8.5：修复图生图失败（参考图过大触发 413）。\n\n- 原因：图生图把参考图转成 base64 放进请求，芽果中转站网关请求体上限约 1 MiB；4.7MB 的参考图变成约 6.3MB 请求被 413 拒绝，界面原来误报“图片生成服务暂时不可用”。\n- 修复：所有图片生成渠道发送本地参考图前自动按预算压缩（单图约不超过 640KB，多图按数量分摊，整体低于 900KB），覆盖画布、封面工作台、地图工作台、AI 工具等全部图生图入口；遇到 413 会明确提示参考图或请求内容过大。\n- 实测：4.7MB 拖鞋 PNG 自动压到 263KB（2048×2048）后，产品设定图真实生成成功。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.4/YaGuoTV-1.8.4-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.4/YaGuoTV-1.8.4-windows-setup.exe",
-      "file_size": 104228678
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.5/YaGuoTV-1.8.5-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.5/YaGuoTV-1.8.5-windows-setup.exe",
+      "file_size": 104230055
     }
   }
 }
