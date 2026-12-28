@@ -1,11 +1,11 @@
 {
-  "version": "1.8.2",
-  "release_notes": "YaGuoTV 1.8.2：短剧带货策划模型与模型配置同步，并支持推理强度。\n\n- 策划模型默认跟随「模型配置」里选好的默认对话模型和推理强度；升级后旧任务自动改为跟随默认，新建任务同样默认跟随；手动在短剧里切换后只影响当前任务。\n- 策划模型选择框改为与模型配置相同的样式：支持搜索、服务商筛选、模型列表，右侧直接选择推理强度（关闭/最低/低/中/高/极高/最高或该模型支持的档位），当前档位显示在模型后面。\n- 策划和分镜请求按所选推理强度发送对应参数，并按不同模型与渠道规则处理思考开关。",
+  "version": "1.8.3",
+  "release_notes": "YaGuoTV 1.8.3：短剧带货继续优化。\n\n- 人物图、产品图点击上传/添加时，先选择「本地上传」或「从资产库选择」；资产库选图支持搜索、全部图片/在库中筛选、多选和缩略图预览，选中的图片会自动复制到短剧素材里使用。\n- 合成成片按流程区分：「每步审核」模式下，全部分段生成或上传并选片后不再自动合成，需要手动点击「合成成片」；「自动生成」模式下仍会自动合成成片，界面提示同步按当前模式显示。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.2/YaGuoTV-1.8.2-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.2/YaGuoTV-1.8.2-windows-setup.exe",
-      "file_size": 104213752
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.3/YaGuoTV-1.8.3-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.3/YaGuoTV-1.8.3-windows-setup.exe",
+      "file_size": 104233032
     }
   }
 }
