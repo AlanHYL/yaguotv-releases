@@ -1,11 +1,11 @@
 {
-  "version": "1.8.5",
-  "release_notes": "YaGuoTV 1.8.5：修复图生图失败（参考图过大触发 413）。\n\n- 原因：图生图把参考图转成 base64 放进请求，芽果中转站网关请求体上限约 1 MiB；4.7MB 的参考图变成约 6.3MB 请求被 413 拒绝，界面原来误报“图片生成服务暂时不可用”。\n- 修复：所有图片生成渠道发送本地参考图前自动按预算压缩（单图约不超过 640KB，多图按数量分摊，整体低于 900KB），覆盖画布、封面工作台、地图工作台、AI 工具等全部图生图入口；遇到 413 会明确提示参考图或请求内容过大。\n- 实测：4.7MB 拖鞋 PNG 自动压到 263KB（2048×2048）后，产品设定图真实生成成功。",
+  "version": "1.8.6",
+  "release_notes": "YaGuoTV 1.8.6：新增平台协议与隐私政策。\n\n- 设置中的「关于」改为「关于与协议」，新增「平台协议」区域，包含《用户服务协议》和《隐私政策》两份文件。\n- 点击任一份协议可在弹窗中查看完整条款；弹窗内可滚动阅读，并支持「下载 Word 文档」保存为 .docx 文件。\n- 协议内容按本平台实际业务（AI 辅助小说、剧本、漫剧/短剧创作、图片与视频生成等）编写，涵盖 AI 生成内容与知识产权、商业承制与交付、内容规范、责任限制、个人信息处理、第三方服务与数据安全等条款。\n- 提示：协议中的运营主体名称、注册地址、个人信息保护负责人、联系邮箱、联系电话目前为待填写占位内容，正式对外使用前需由平台方补齐。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.5/YaGuoTV-1.8.5-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.5/YaGuoTV-1.8.5-windows-setup.exe",
-      "file_size": 104230055
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.6/YaGuoTV-1.8.6-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.6/YaGuoTV-1.8.6-windows-setup.exe",
+      "file_size": 104295113
     }
   }
 }
