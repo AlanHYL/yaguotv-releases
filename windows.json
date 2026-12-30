@@ -1,11 +1,11 @@
 {
-  "version": "1.8.7",
-  "release_notes": "YaGuoTV 1.8.7：图生图改为按芽果中转站新版接口先把参考图上传图床，再把公网链接发给模型。\n\n- 芽果中转站图片接口已更新：图生图参考图（image 字段）只接受公网 http(s) 链接，不再接受 Base64 或本地文件。本版起所有图生图入口（画布图片卡片与预设、封面工作台、地图工作台、AI 图片工具、制片图片任务）都会先把参考图上传到图床，再把公网链接交给模型。\n- 不再压缩参考图：撤销 v1.8.5 的参考图压缩逻辑，参考图按原图上传图床。\n- 图床默认使用「雅果默认存储」（登录芽果账号即可用，无需手动配置）；也可在 设置 → 存储 → 对象存储 改用自己的 S3 兼容存储。\n- 未单独配置对象存储时，视频参考素材也会自动使用雅果默认存储上传（不再回退 Base64）。\n- 提示：参考图由中转站从图床拉取，偶发拉取超时（界面提示图片生成服务暂时不可用）时重新点一次生成即可。",
+  "version": "1.8.8",
+  "release_notes": "YaGuoTV 1.8.8：短剧带货新增「优化提示词」与「还原最初提示词」。\n\n- 提示词编辑弹窗新增「优化提示词」：输入优化要求（例如“使用图1，不使用图234，产品大小缩小到约为手掌的一半”），由对话模型结合当前提示词与本段参考图做局部改写；优化结果可查看、继续手动修改、复制，点「采用」后才会写回提示词并保存。\n- 新增「还原最初提示词」：首次手动修改前会保留模型最初生成的提示词，可一键还原回最初版本。\n- 优化时显示「正在根据优化要求改写提示词…」/「已完成提示词定向优化」，并显示优化结果字数；未填写优化要求时提示「请先填写优化要求」。\n- 「重新生成提示词」后，最初提示词快照会更新为新生成的版本。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.7/YaGuoTV-1.8.7-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.7/YaGuoTV-1.8.7-windows-setup.exe",
-      "file_size": 104300386
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.8/YaGuoTV-1.8.8-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.8/YaGuoTV-1.8.8-windows-setup.exe",
+      "file_size": 104301987
     }
   }
 }
