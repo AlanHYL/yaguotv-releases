@@ -1,11 +1,11 @@
 {
-  "version": "1.8.8",
-  "release_notes": "YaGuoTV 1.8.8：短剧带货新增「优化提示词」与「还原最初提示词」。\n\n- 提示词编辑弹窗新增「优化提示词」：输入优化要求（例如“使用图1，不使用图234，产品大小缩小到约为手掌的一半”），由对话模型结合当前提示词与本段参考图做局部改写；优化结果可查看、继续手动修改、复制，点「采用」后才会写回提示词并保存。\n- 新增「还原最初提示词」：首次手动修改前会保留模型最初生成的提示词，可一键还原回最初版本。\n- 优化时显示「正在根据优化要求改写提示词…」/「已完成提示词定向优化」，并显示优化结果字数；未填写优化要求时提示「请先填写优化要求」。\n- 「重新生成提示词」后，最初提示词快照会更新为新生成的版本。",
+  "version": "1.8.9",
+  "release_notes": "YaGuoTV 1.8.9：图床参考图拉取失败的可读提示与自动重试。\n\n- 当模型服务拉取参考图失败（图床返回 472 / 拉图超时）时，界面不再显示英文原始报错，改为可读中文提示：「参考图读取失败：图床暂时拒绝了模型服务的下载请求，请稍后重试。」\n- 遇到这类偶发失败时，App 会自动重试（最多共 3 次提交，间隔 2 秒、4 秒；可取消）。\n- 说明：图床已新增 TCP 直连入口（绕开网关 WAF），新上传的参考图不再受 472 影响，本版作为兜底。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.8/YaGuoTV-1.8.8-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.8/YaGuoTV-1.8.8-windows-setup.exe",
-      "file_size": 104301987
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.9/YaGuoTV-1.8.9-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.9/YaGuoTV-1.8.9-windows-setup.exe",
+      "file_size": 104310346
     }
   }
 }
