@@ -1,11 +1,11 @@
 {
-  "version": "1.8.9",
-  "release_notes": "YaGuoTV 1.8.9：图床参考图拉取失败的可读提示与自动重试。\n\n- 当模型服务拉取参考图失败（图床返回 472 / 拉图超时）时，界面不再显示英文原始报错，改为可读中文提示：「参考图读取失败：图床暂时拒绝了模型服务的下载请求，请稍后重试。」\n- 遇到这类偶发失败时，App 会自动重试（最多共 3 次提交，间隔 2 秒、4 秒；可取消）。\n- 说明：图床已新增 TCP 直连入口（绕开网关 WAF），新上传的参考图不再受 472 影响，本版作为兜底。",
+  "version": "1.8.10",
+  "release_notes": "YaGuoTV 1.8.10：短剧带货校验补严（提示词保存 / 分镜 / 策划）\n\n- 提示词弹窗：「保存提示词」在正文为空或引用了本段未附带的图号（如 [@4] / 图4）时禁用，并提示「本段没有图N，请按上方素材顺序填写图号」；「优化结果」引用非法图号时「采用」同样禁用。\n- 分镜生成：镜头数量、说话人、图号对不上时不再静默兜底，而是把具体错误反馈给模型自动重试一次。\n- 策划生成：补齐每段开场/剧情/台词必填、声线键必须对应待补声音卡图号、剧情模式对白逐行「称呼：台词」、完整对白逐字按序保留等校验。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.9/YaGuoTV-1.8.9-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.9/YaGuoTV-1.8.9-windows-setup.exe",
-      "file_size": 104310346
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.10/YaGuoTV-1.8.10-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.10/YaGuoTV-1.8.10-windows-setup.exe",
+      "file_size": 104310524
     }
   }
 }
