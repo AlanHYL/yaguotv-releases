@@ -1,11 +1,11 @@
 {
-  "version": "1.8.10",
-  "release_notes": "YaGuoTV 1.8.10：短剧带货校验补严（提示词保存 / 分镜 / 策划）\n\n- 提示词弹窗：「保存提示词」在正文为空或引用了本段未附带的图号（如 [@4] / 图4）时禁用，并提示「本段没有图N，请按上方素材顺序填写图号」；「优化结果」引用非法图号时「采用」同样禁用。\n- 分镜生成：镜头数量、说话人、图号对不上时不再静默兜底，而是把具体错误反馈给模型自动重试一次。\n- 策划生成：补齐每段开场/剧情/台词必填、声线键必须对应待补声音卡图号、剧情模式对白逐行「称呼：台词」、完整对白逐字按序保留等校验。",
+  "version": "1.8.11",
+  "release_notes": "YaGuoTV 1.8.11：短剧带货「提交结果未知需确认」与「删除任务保护」\n\n- 视频提交结果未知（提交超时/网络抖动，或上次提交中途退出）时，该版本标记为「待确认」：不会因为误点直接重新提交造成重复扣费。\n- 待确认的分段卡片新增「重新查询原任务」（用原任务号继续查询并取回视频）与「确认重新提交」（弹窗说明可能重复计费，确认后才允许重提）。\n- 查询视频时网络连续失败或等待超时，也归为「待确认」而不再直接判失败。\n- 删除任务前检查：正在生成视频/提示词/策划/配音/合成，或还有未完成的视频版本时，提示「请等待当前任务完成」并阻止删除；确认弹窗后还会再检查一次。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.10/YaGuoTV-1.8.10-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.10/YaGuoTV-1.8.10-windows-setup.exe",
-      "file_size": 104310524
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.11/YaGuoTV-1.8.11-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.11/YaGuoTV-1.8.11-windows-setup.exe",
+      "file_size": 104317276
     }
   }
 }
