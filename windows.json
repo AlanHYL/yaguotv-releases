@@ -1,11 +1,11 @@
 {
-  "version": "1.9.3",
-  "release_notes": "YaGuoTV 1.9.3：短剧复刻第二期（收尾）——确认对白后生成每段提示词并进入视频生产\n\n- 复刻全片策划完成后，左侧出现「确认对白，生成提示词」：把复刻策划（场景、逐句对白、每段画面摘要与固定素材）同步为分段提示词，进入和短剧带货一样的「提示词与视频」生产界面。\n- 之后可照常编辑每段提示词、生成视频、合成成片、AI 配音。\n- 策划结果未生成分段前，右侧仍可逐句编辑对白；也可「重新推理并策划全片」。",
+  "version": "1.9.4",
+  "release_notes": "YaGuoTV 1.9.4：短剧复刻左侧栏按参考版对齐，并补上「完整对白（可选）」\n\n- 短剧复刻左侧栏去掉带货专属的「输入方式」和「成片设置」（专属背景音乐 / 成片配音），只保留复刻需要的栏目。\n- 「短剧要求及说明」在复刻模式改名为「替换说明」，占位提示改为参考版示例。\n- 新增复刻专属「完整对白（可选）」：粘贴参考视频完整对白（每行「人物：对白」），逐说话人指定对应人物图，进入全片策划后参与文案核对与人物分配。\n- 已有全片策划后，替换说明与完整对白变为只读；「全片流程」自动生成模式对复刻同样生效（确认对白后自动提交视频并合成）。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.9.3/YaGuoTV-1.9.3-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.9.3/YaGuoTV-1.9.3-windows-setup.exe",
-      "file_size": 104390811
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.9.4/YaGuoTV-1.9.4-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.9.4/YaGuoTV-1.9.4-windows-setup.exe",
+      "file_size": 104381378
     }
   }
 }
