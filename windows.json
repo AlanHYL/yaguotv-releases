@@ -1,11 +1,11 @@
 {
-  "version": "1.8.12",
-  "release_notes": "YaGuoTV 1.8.12：短剧复刻第一期——原片接入、停顿检测与切点编辑器\n\n- 顶部新增「短剧带货 / 短剧复刻」切换；复刻任务单独管理，首次进入自动新建空任务。\n- 左侧新增「复刻原片」：上传一条不超过 5 分钟的视频，自动读取时长并检测口播停顿，按 5–30 秒一段、最多 20 段推荐切点；可更换或移除原片。\n- 主区「原片分段」编辑器：视频播放器标出切点（点黄色标记从切点前 2 秒试听）、显示下一刀可切位置、在当前位置添加切点、逐段修改切点秒数/试听/移除、「采用推荐切点」、非法段标红提示、原片文件被改动时提示重新选择。\n- 原片推理与复刻策划将在后续版本接入。",
+  "version": "1.9.0",
+  "release_notes": "YaGuoTV 1.9.0：短剧复刻第二期（上）——原片逐段推理（取证）\n\n- 左侧新增「推理原片（取证）」按钮：对原片逐段抽帧交给支持看图的对话模型，识别每段画面动作、逐句对白（说话人/台词/时间）、画面字幕与特效；显示进度，失败段会记住，重跑只补失败段。\n- 主区下方显示每段取证结果（画面动作、逐句对白与时间、字幕、特效）。\n- 切点或原片变化后旧取证自动作废。\n- 提示：默认策划模型 deepseek-v4-flash 不支持看图，请在左侧「策划模型」选择支持图片输入的模型后再推理原片。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.12/YaGuoTV-1.8.12-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.12/YaGuoTV-1.8.12-windows-setup.exe",
-      "file_size": 104344749
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.9.0/YaGuoTV-1.9.0-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.9.0/YaGuoTV-1.9.0-windows-setup.exe",
+      "file_size": 104354422
     }
   }
 }
