@@ -1,11 +1,11 @@
 {
-  "version": "1.8.11",
-  "release_notes": "YaGuoTV 1.8.11：短剧带货「提交结果未知需确认」与「删除任务保护」\n\n- 视频提交结果未知（提交超时/网络抖动，或上次提交中途退出）时，该版本标记为「待确认」：不会因为误点直接重新提交造成重复扣费。\n- 待确认的分段卡片新增「重新查询原任务」（用原任务号继续查询并取回视频）与「确认重新提交」（弹窗说明可能重复计费，确认后才允许重提）。\n- 查询视频时网络连续失败或等待超时，也归为「待确认」而不再直接判失败。\n- 删除任务前检查：正在生成视频/提示词/策划/配音/合成，或还有未完成的视频版本时，提示「请等待当前任务完成」并阻止删除；确认弹窗后还会再检查一次。",
+  "version": "1.8.12",
+  "release_notes": "YaGuoTV 1.8.12：短剧复刻第一期——原片接入、停顿检测与切点编辑器\n\n- 顶部新增「短剧带货 / 短剧复刻」切换；复刻任务单独管理，首次进入自动新建空任务。\n- 左侧新增「复刻原片」：上传一条不超过 5 分钟的视频，自动读取时长并检测口播停顿，按 5–30 秒一段、最多 20 段推荐切点；可更换或移除原片。\n- 主区「原片分段」编辑器：视频播放器标出切点（点黄色标记从切点前 2 秒试听）、显示下一刀可切位置、在当前位置添加切点、逐段修改切点秒数/试听/移除、「采用推荐切点」、非法段标红提示、原片文件被改动时提示重新选择。\n- 原片推理与复刻策划将在后续版本接入。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.11/YaGuoTV-1.8.11-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.11/YaGuoTV-1.8.11-windows-setup.exe",
-      "file_size": 104317276
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.12/YaGuoTV-1.8.12-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.8.12/YaGuoTV-1.8.12-windows-setup.exe",
+      "file_size": 104344749
     }
   }
 }
