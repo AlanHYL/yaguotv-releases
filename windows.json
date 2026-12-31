@@ -1,11 +1,11 @@
 {
-  "version": "1.9.0",
-  "release_notes": "YaGuoTV 1.9.0：短剧复刻第二期（上）——原片逐段推理（取证）\n\n- 左侧新增「推理原片（取证）」按钮：对原片逐段抽帧交给支持看图的对话模型，识别每段画面动作、逐句对白（说话人/台词/时间）、画面字幕与特效；显示进度，失败段会记住，重跑只补失败段。\n- 主区下方显示每段取证结果（画面动作、逐句对白与时间、字幕、特效）。\n- 切点或原片变化后旧取证自动作废。\n- 提示：默认策划模型 deepseek-v4-flash 不支持看图，请在左侧「策划模型」选择支持图片输入的模型后再推理原片。",
+  "version": "1.9.1",
+  "release_notes": "YaGuoTV 1.9.1：短剧复刻第二期（中）—— 全片策划（djfk-plan 分组策划）\n\n- 「推理原片并策划全片」一键完成：原片逐段取证 → 全片策划（每 5 段一组调用对话模型）→ 校验合并。\n- 复刻策划给出：公共场景、每段画面 summary 与出镜人物/固定素材、每句对白归属到人物图与逐句台词（时间缩放到段内）、缺声音卡人物的声音特征回填。\n- 校验：对白漏分/重复、无效人物或固定素材图号、段数顺序错误、缺 summary 会把具体错误反馈给模型重试一次。\n- 主区新增「复刻全片策划」：场景、每段摘要、逐句对白（编号、时间、人物、台词、疑点）。\n- 逐句对白编辑、分镜生成与视频提交、分组配音将在后续版本接入。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.9.0/YaGuoTV-1.9.0-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.9.0/YaGuoTV-1.9.0-windows-setup.exe",
-      "file_size": 104354422
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.9.1/YaGuoTV-1.9.1-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.9.1/YaGuoTV-1.9.1-windows-setup.exe",
+      "file_size": 104369547
     }
   }
 }
