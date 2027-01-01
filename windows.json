@@ -1,11 +1,11 @@
 {
-  "version": "1.10.0",
-  "release_notes": "YaGuoTV 1.10.0：短剧复刻「分组配音」与「应用新配音」\n\n- 分组配音：合成成片后点「全片配音」，按段自动分组（每组 4–120 秒，尽量少的组数），弹窗里可先改本次配音专用台词、查看每组的配音台本；提交后逐组生成配音，每组卡片单独显示进度，失败可只重试这一组。\n- 应用新配音：全部组完成后可选「应用」并点「重新合成」生效，成片显示「新配音」；选「不应用」再重新合成可恢复视频原声，已生成的配音保留可再切换（切换音轨不收费）。\n- 每组配音生成后可直接试听、打开所在目录。\n- 切换选片或重新生成分段后旧配音自动作废，避免对错视频。",
+  "version": "1.11.0",
+  "release_notes": "YaGuoTV 1.11.0：短剧人物「声音卡」——上传音频或从资产库选音色，生成视频时带上参考音频\n\n- 人物设置里新增「声音卡（可选）」：可以上传自己的音频（mp3/wav/m4a/aac/ogg/flac），也可以直接从资产库选——内置 98 个角色音色和已上传的音频都在里面，可搜索。\n- 生成视频时声音卡会自动作为参考音频一起提交给视频模型（和画布参考音频生视频同一套协议），提示词里写明「图N 中的角色使用 音频K 的音色。参考音频仅提供声线，台词与情绪以本次提示词为准。」。\n- 每个模型能带几条参考音频按模型能力自动限制（SD2.0 系列最多 3 条），超出会在生成前提示。\n- 人物卡上会显示「声音卡」标记，可随时更换或移除；短剧任务保存后会记住声音卡。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.10.0/YaGuoTV-1.10.0-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.10.0/YaGuoTV-1.10.0-windows-setup.exe",
-      "file_size": 104430216
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.11.0/YaGuoTV-1.11.0-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.11.0/YaGuoTV-1.11.0-windows-setup.exe",
+      "file_size": 104433312
     }
   }
 }
