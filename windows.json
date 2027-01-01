@@ -1,11 +1,11 @@
 {
-  "version": "1.11.0",
-  "release_notes": "YaGuoTV 1.11.0：短剧人物「声音卡」——上传音频或从资产库选音色，生成视频时带上参考音频\n\n- 人物设置里新增「声音卡（可选）」：可以上传自己的音频（mp3/wav/m4a/aac/ogg/flac），也可以直接从资产库选——内置 98 个角色音色和已上传的音频都在里面，可搜索。\n- 生成视频时声音卡会自动作为参考音频一起提交给视频模型（和画布参考音频生视频同一套协议），提示词里写明「图N 中的角色使用 音频K 的音色。参考音频仅提供声线，台词与情绪以本次提示词为准。」。\n- 每个模型能带几条参考音频按模型能力自动限制（SD2.0 系列最多 3 条），超出会在生成前提示。\n- 人物卡上会显示「声音卡」标记，可随时更换或移除；短剧任务保存后会记住声音卡。",
+  "version": "1.12.0",
+  "release_notes": "YaGuoTV 1.12.0：从视频里提取音频 + 声音卡试听 + 时长提示\n\n- 复刻爆款视频里可以直接提取声音：复刻页顶部有「提取原片音频」提取整段原片；每一段的分段卡上还有「提取本段音频」，只取这一段的时长，适合直接做人物声音卡。\n- 自己生成的视频也能提取：每段视频卡上有「提取音频」，成片有「提取成片音频」；复刻任务进入制作页后，顶部同样保留「提取原片音频」。\n- 提取出来的音频可以：先试听；一键「设为某个人物的声音卡」（生成视频时作为参考音频交给视频模型）；改名字后「保存到素材库」（之后在资产库→音频和「从资产库选择声音卡」里都能找到）。\n- 人物设置里的声音卡新增「试听」按钮，播放中可随时停止；并显示声音卡时长。\n- 声音卡时长检查：建议 2–30 秒，太短或太长会在人物弹窗、左侧栏底部和制作页顶部提示；旧任务里的声音卡会自动补读时长。\n- 格式兼容：提取出的音频为 MP3；上传的 m4a、aac、ogg、flac 等格式的声音卡会自动转成 MP3 再保存（视频模型参考音频只接收 MP3/WAV）。\n- 复刻任务里给人物设置的声音卡，生成视频时同样作为参考音频提交并写入提示词。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.11.0/YaGuoTV-1.11.0-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.11.0/YaGuoTV-1.11.0-windows-setup.exe",
-      "file_size": 104433312
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.12.0/YaGuoTV-1.12.0-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.12.0/YaGuoTV-1.12.0-windows-setup.exe",
+      "file_size": 104438300
     }
   }
 }
