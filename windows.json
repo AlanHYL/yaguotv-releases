@@ -1,11 +1,11 @@
 {
-  "version": "1.13.0",
-  "release_notes": "YaGuoTV 1.13.0：提取音频按「人声 / 背景音乐 / 原声」分开提取\n\n- 「提取音频」弹窗顶部新增三个分类：人声（对白/配音，适合设为人物声音卡）、背景音乐（配乐与环境声）、原声（视频里的完整混合声）。\n- 每个分类独立提取、独立试听：切到哪个分类就提取哪个，可分别改名保存到素材库；人声和原声还可以一键设成某个人物的声音卡，背景音乐只提供保存到素材库。\n- 复刻原片、分段视频、成片的提取入口不变；关闭弹窗会停止正在进行的提取并清理临时文件。\n- 单声道视频无法区分人声和配乐：选「人声」会按原声输出并给出提示，选「背景音乐」会提示换立体声视频；没有声音的视频会直接提示没有声音。\n- 人声输出为单声道 MP3，背景音乐输出为立体声 MP3（已尽量压低人声，可能带少量残留）；原声保持立体声 MP3。\n- 说明：分离用的是本机内置的声道/对话增强处理（不是云端 AI 分轨模型），对白居中、配乐铺开的短视频效果较好。",
+  "version": "1.14.0",
+  "release_notes": "YaGuoTV 1.14.0：取消「提取音频」功能；复刻全片配音可选音色；资产库选声音卡可试听\n\n- 取消「提取音频」功能：根据反馈，星宝AI画板没有这个功能，之前分开提取的背景音乐也不够干净；复刻页、分段视频、成片上的提取音频入口和弹窗已全部移除。\n- 短剧复刻的「全片配音」弹窗新增「音色设置」：每个角色都可以像短剧带货那样下拉选择配音音色；默认按人物描述自动匹配，选好的音色会用于本次配音并显示在配音提示词里。\n- 人物声音卡的「从资产库选择」列表每行新增「试听」按钮：内置音色和已上传的音频都能直接试听，播放中可点「停止」。\n- 保留人物声音卡上传/从资产库选择、试听、时长提示（2–30 秒）和格式自动转换（m4a 等自动转 MP3）等已有功能。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.13.0/YaGuoTV-1.13.0-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.13.0/YaGuoTV-1.13.0-windows-setup.exe",
-      "file_size": 104451560
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.14.0/YaGuoTV-1.14.0-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.14.0/YaGuoTV-1.14.0-windows-setup.exe",
+      "file_size": 104448328
     }
   }
 }
