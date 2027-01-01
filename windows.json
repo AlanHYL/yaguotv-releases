@@ -1,11 +1,11 @@
 {
-  "version": "1.9.6",
-  "release_notes": "YaGuoTV 1.9.6：修复原片推理在思考模型下报「未找到合法 JSON」\n\n- 原因：对话模型请求的输出上限原来固定为 8000，思考类模型（deepseek-flash 高推理档位）的思考内容也计入上限，长一点的片段容易把取证 JSON 截断，界面就报「模型返回格式错误：未找到合法 JSON」。\n- 修复：请求输出上限改为按模型目录取该模型允许的上限（封顶 32000，未知模型仍用 8000）；输出被截断时给出「模型输出被截断，请重试」的明确提示。\n- 原片逐段取证遇到格式或校验错误会自动带校验反馈重试一次，再失败才标记该段并显示「重试第 N 段」。\n- 分镜里模型常写的 [@图1] 这类引用会自动统一成 [@1]，避免提示词里人物引用失效。",
+  "version": "1.10.0",
+  "release_notes": "YaGuoTV 1.10.0：短剧复刻「分组配音」与「应用新配音」\n\n- 分组配音：合成成片后点「全片配音」，按段自动分组（每组 4–120 秒，尽量少的组数），弹窗里可先改本次配音专用台词、查看每组的配音台本；提交后逐组生成配音，每组卡片单独显示进度，失败可只重试这一组。\n- 应用新配音：全部组完成后可选「应用」并点「重新合成」生效，成片显示「新配音」；选「不应用」再重新合成可恢复视频原声，已生成的配音保留可再切换（切换音轨不收费）。\n- 每组配音生成后可直接试听、打开所在目录。\n- 切换选片或重新生成分段后旧配音自动作废，避免对错视频。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.9.6/YaGuoTV-1.9.6-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.9.6/YaGuoTV-1.9.6-windows-setup.exe",
-      "file_size": 104399208
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.10.0/YaGuoTV-1.10.0-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.10.0/YaGuoTV-1.10.0-windows-setup.exe",
+      "file_size": 104430216
     }
   }
 }
