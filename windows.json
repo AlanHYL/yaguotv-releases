@@ -1,11 +1,11 @@
 {
-  "version": "1.14.0",
-  "release_notes": "YaGuoTV 1.14.0：取消「提取音频」功能；复刻全片配音可选音色；资产库选声音卡可试听\n\n- 取消「提取音频」功能：根据反馈，星宝AI画板没有这个功能，之前分开提取的背景音乐也不够干净；复刻页、分段视频、成片上的提取音频入口和弹窗已全部移除。\n- 短剧复刻的「全片配音」弹窗新增「音色设置」：每个角色都可以像短剧带货那样下拉选择配音音色；默认按人物描述自动匹配，选好的音色会用于本次配音并显示在配音提示词里。\n- 人物声音卡的「从资产库选择」列表每行新增「试听」按钮：内置音色和已上传的音频都能直接试听，播放中可点「停止」。\n- 保留人物声音卡上传/从资产库选择、试听、时长提示（2–30 秒）和格式自动转换（m4a 等自动转 MP3）等已有功能。",
+  "version": "1.14.1",
+  "release_notes": "YaGuoTV 1.14.1：短剧里的视频进度条现在可以点击和拖动定位\n\n- 短剧带货、短剧复刻里的视频播放器进度条都能用：点任意位置直接跳转，按住圆点左右拖动选位置、松手生效。\n- 覆盖分段视频、合成成片、复刻原片切片、选视频弹窗预览、配音试听等所有短剧视频播放器。\n- 拖动时圆点会放大显示当前位置，不改变当前播放/暂停状态；复刻原片进度条保留黄色切点标记（点击试听前 2 秒），底部提示补充「拖动进度条定位」。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.14.0/YaGuoTV-1.14.0-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.14.0/YaGuoTV-1.14.0-windows-setup.exe",
-      "file_size": 104448328
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.14.1/YaGuoTV-1.14.1-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.14.1/YaGuoTV-1.14.1-windows-setup.exe",
+      "file_size": 104453972
     }
   }
 }
