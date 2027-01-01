@@ -1,11 +1,11 @@
 {
-  "version": "1.9.5",
-  "release_notes": "YaGuoTV 1.9.5：短剧复刻补上「返回调整」「分镜确认」「精细重试」\n\n- 返回调整：出完全片策划后可一键清空当前策划和对白修改，保留原片、切点、素材、替换说明、完整对白与已完成的原片取证，回到可编辑状态。\n- 分镜确认：核对逐句对白后先为每段生成「起始画面 / 镜头与动作 / 结束画面」分镜，再生成提示词；可在审核页逐段「编辑画面」，改完再确认。自动生成模式下策划后会自动生成分镜并提交流程，分镜失败时自动关闭自动模式并保留策划。\n- 精细重试：右侧或底部按情况给出「重试第 N 段」「继续策划（复用 N 段推理）」「重试全片策划」「重试第 N 段分镜」，已完成的推理与分镜不会重复跑；「重新策划」前先确认会覆盖当前策划和对白修改。\n- 复刻输入校验：开始前检查「请先添加人物图」「请填写替换说明」。",
+  "version": "1.9.6",
+  "release_notes": "YaGuoTV 1.9.6：修复原片推理在思考模型下报「未找到合法 JSON」\n\n- 原因：对话模型请求的输出上限原来固定为 8000，思考类模型（deepseek-flash 高推理档位）的思考内容也计入上限，长一点的片段容易把取证 JSON 截断，界面就报「模型返回格式错误：未找到合法 JSON」。\n- 修复：请求输出上限改为按模型目录取该模型允许的上限（封顶 32000，未知模型仍用 8000）；输出被截断时给出「模型输出被截断，请重试」的明确提示。\n- 原片逐段取证遇到格式或校验错误会自动带校验反馈重试一次，再失败才标记该段并显示「重试第 N 段」。\n- 分镜里模型常写的 [@图1] 这类引用会自动统一成 [@1]，避免提示词里人物引用失效。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.9.5/YaGuoTV-1.9.5-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.9.5/YaGuoTV-1.9.5-windows-setup.exe",
-      "file_size": 104399788
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.9.6/YaGuoTV-1.9.6-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.9.6/YaGuoTV-1.9.6-windows-setup.exe",
+      "file_size": 104399208
     }
   }
 }
