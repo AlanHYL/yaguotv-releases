@@ -1,11 +1,11 @@
 {
-  "version": "1.12.0",
-  "release_notes": "YaGuoTV 1.12.0：从视频里提取音频 + 声音卡试听 + 时长提示\n\n- 复刻爆款视频里可以直接提取声音：复刻页顶部有「提取原片音频」提取整段原片；每一段的分段卡上还有「提取本段音频」，只取这一段的时长，适合直接做人物声音卡。\n- 自己生成的视频也能提取：每段视频卡上有「提取音频」，成片有「提取成片音频」；复刻任务进入制作页后，顶部同样保留「提取原片音频」。\n- 提取出来的音频可以：先试听；一键「设为某个人物的声音卡」（生成视频时作为参考音频交给视频模型）；改名字后「保存到素材库」（之后在资产库→音频和「从资产库选择声音卡」里都能找到）。\n- 人物设置里的声音卡新增「试听」按钮，播放中可随时停止；并显示声音卡时长。\n- 声音卡时长检查：建议 2–30 秒，太短或太长会在人物弹窗、左侧栏底部和制作页顶部提示；旧任务里的声音卡会自动补读时长。\n- 格式兼容：提取出的音频为 MP3；上传的 m4a、aac、ogg、flac 等格式的声音卡会自动转成 MP3 再保存（视频模型参考音频只接收 MP3/WAV）。\n- 复刻任务里给人物设置的声音卡，生成视频时同样作为参考音频提交并写入提示词。",
+  "version": "1.13.0",
+  "release_notes": "YaGuoTV 1.13.0：提取音频按「人声 / 背景音乐 / 原声」分开提取\n\n- 「提取音频」弹窗顶部新增三个分类：人声（对白/配音，适合设为人物声音卡）、背景音乐（配乐与环境声）、原声（视频里的完整混合声）。\n- 每个分类独立提取、独立试听：切到哪个分类就提取哪个，可分别改名保存到素材库；人声和原声还可以一键设成某个人物的声音卡，背景音乐只提供保存到素材库。\n- 复刻原片、分段视频、成片的提取入口不变；关闭弹窗会停止正在进行的提取并清理临时文件。\n- 单声道视频无法区分人声和配乐：选「人声」会按原声输出并给出提示，选「背景音乐」会提示换立体声视频；没有声音的视频会直接提示没有声音。\n- 人声输出为单声道 MP3，背景音乐输出为立体声 MP3（已尽量压低人声，可能带少量残留）；原声保持立体声 MP3。\n- 说明：分离用的是本机内置的声道/对话增强处理（不是云端 AI 分轨模型），对白居中、配乐铺开的短视频效果较好。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.12.0/YaGuoTV-1.12.0-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.12.0/YaGuoTV-1.12.0-windows-setup.exe",
-      "file_size": 104438300
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.13.0/YaGuoTV-1.13.0-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.13.0/YaGuoTV-1.13.0-windows-setup.exe",
+      "file_size": 104451560
     }
   }
 }
