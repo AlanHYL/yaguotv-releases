@@ -1,11 +1,11 @@
 {
-  "version": "1.9.4",
-  "release_notes": "YaGuoTV 1.9.4：短剧复刻左侧栏按参考版对齐，并补上「完整对白（可选）」\n\n- 短剧复刻左侧栏去掉带货专属的「输入方式」和「成片设置」（专属背景音乐 / 成片配音），只保留复刻需要的栏目。\n- 「短剧要求及说明」在复刻模式改名为「替换说明」，占位提示改为参考版示例。\n- 新增复刻专属「完整对白（可选）」：粘贴参考视频完整对白（每行「人物：对白」），逐说话人指定对应人物图，进入全片策划后参与文案核对与人物分配。\n- 已有全片策划后，替换说明与完整对白变为只读；「全片流程」自动生成模式对复刻同样生效（确认对白后自动提交视频并合成）。",
+  "version": "1.9.5",
+  "release_notes": "YaGuoTV 1.9.5：短剧复刻补上「返回调整」「分镜确认」「精细重试」\n\n- 返回调整：出完全片策划后可一键清空当前策划和对白修改，保留原片、切点、素材、替换说明、完整对白与已完成的原片取证，回到可编辑状态。\n- 分镜确认：核对逐句对白后先为每段生成「起始画面 / 镜头与动作 / 结束画面」分镜，再生成提示词；可在审核页逐段「编辑画面」，改完再确认。自动生成模式下策划后会自动生成分镜并提交流程，分镜失败时自动关闭自动模式并保留策划。\n- 精细重试：右侧或底部按情况给出「重试第 N 段」「继续策划（复用 N 段推理）」「重试全片策划」「重试第 N 段分镜」，已完成的推理与分镜不会重复跑；「重新策划」前先确认会覆盖当前策划和对白修改。\n- 复刻输入校验：开始前检查「请先添加人物图」「请填写替换说明」。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.9.4/YaGuoTV-1.9.4-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.9.4/YaGuoTV-1.9.4-windows-setup.exe",
-      "file_size": 104381378
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.9.5/YaGuoTV-1.9.5-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.9.5/YaGuoTV-1.9.5-windows-setup.exe",
+      "file_size": 104399788
     }
   }
 }
