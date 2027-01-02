@@ -1,11 +1,11 @@
 {
-  "version": "1.14.1",
-  "release_notes": "YaGuoTV 1.14.1：短剧里的视频进度条现在可以点击和拖动定位\n\n- 短剧带货、短剧复刻里的视频播放器进度条都能用：点任意位置直接跳转，按住圆点左右拖动选位置、松手生效。\n- 覆盖分段视频、合成成片、复刻原片切片、选视频弹窗预览、配音试听等所有短剧视频播放器。\n- 拖动时圆点会放大显示当前位置，不改变当前播放/暂停状态；复刻原片进度条保留黄色切点标记（点击试听前 2 秒），底部提示补充「拖动进度条定位」。",
+  "version": "1.15.0",
+  "release_notes": "YaGuoTV 1.15.0：底层内核大版本升级，新增百炼音乐与视频主体追踪等能力。\n\n- 内核升级：对齐最新上游版本，带来手机同局域网远程访问（默认关闭）、视频主体追踪、剪辑自动混音与子时间线嵌套、AI 动效与转场、年度创作报告、3D 导演台本地渲染等新功能。\n- 新增「百炼」供应商卡片（排在 Magpie 路由渠道下面）：仅提供 HappyShrimp 2.0 音乐模型（支持歌词歌曲与纯音乐，0.2 元/首）；在模型配置页填写阿里云百炼北京地域业务空间地址与 API Key 后启用，画布音频卡片新增「音乐」页签可选该模型。\n- 视频主体追踪：在视频卡片或剪辑时间线点选主体，可做透明/白底抠像、背景虚化、主体马赛克、主体描边、跟随裁切；模型由本应用自有发布源提供（Apache-2.0，首次使用下载约 83MB）。\n- 模型渠道规则：图片模型与视频模型仍只使用芽果中转站；其它图片/视频渠道不接入、不展示。设置里的模型配置仍为：芽果中转站账号、DeepSeek、Magpie、百炼音乐。\n- 其它：移除新增的赞赏/演示内容与旧品牌残留；修复自动备份轮转命名、年度报告素材与主体追踪水印图路径。\n- 提示：百炼音乐实际生成需要填写有效的百炼北京地域业务空间地址和 API Key。",
   "platforms": {
     "windows": {
-      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.14.1/YaGuoTV-1.14.1-windows-setup.exe",
-      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.14.1/YaGuoTV-1.14.1-windows-setup.exe",
-      "file_size": 104453972
+      "download_url": "https://gh-proxy.com/https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.15.0/YaGuoTV-1.15.0-windows-setup.exe",
+      "fallback_download_url": "https://github.com/AlanHYL/yaguotv-releases/releases/download/v1.15.0/YaGuoTV-1.15.0-windows-setup.exe",
+      "file_size": 110349885
     }
   }
 }
